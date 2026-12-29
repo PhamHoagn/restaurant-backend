@@ -14,4 +14,4 @@ dotnet run
 
 Nhập `25` rồi nhấn Enter hai lần, mỗi lần nhập một giá. Kết quả sau hai lượt là 2 phần và 50 xu. Nhập `q` để thoát.
 
-[Frontend Unity](https://github.com/PhamHoagn/HoangsBistro) sử dụng bản sao `Sales.cs` trong `Assets`. Khi thay đổi logic, cập nhật file này ở cả hai repo.
+[Frontend Unity](https://github.com/PhamHoagn/restaurant-frontend) sử dụng bản sao `Sales.cs` trong `Assets`. Khi thay đổi logic, cập nhật file này ở cả hai repo.
